@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>ESP Control Panel</title>
+
+  <!-- WAJIB ADA -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>ESP Control Panel</h1>
+
+    <div class="grid">
+      <!-- Relay 1 -->
+      <div class="device">
+        <h3>Relay 1</h3>
+        <div id="indicator-1" class="indicator off"></div>
+        <p id="status-1">Status: OFF</p>
+        <button onclick="setRelay(1, 'ON')">ON</button>
+        <button onclick="setRelay(1, 'OFF')">OFF</button>
+
+        <div class="timer">
+         <label>ON</label>
+         <input type="time" id="on-1" step="60" lang="id">
+
+         <label>OFF</label>
+         <input type="time" id="off-1" step="60" lang="id">
+
+         <button onclick="saveTimer(1)">Save Timer</button>
+        </div>
+      </div>
+
+      <!-- Relay 2 -->
+      <div class="device">
+        <h3>Relay 2</h3>
+        <div id="indicator-2" class="indicator off"></div>
+        <p id="status-2">Status: OFF</p>
+        <button onclick="setRelay(2, 'ON')">ON</button>
+        <button onclick="setRelay(2, 'OFF')">OFF</button>
+
+        <div class="timer">
+         <label>ON</label>
+         <input type="time" id="on-2" step="60" lang="id">
+
+         <label>OFF</label>
+         <input type="time" id="off-2" step="60" lang="id">
+
+         <button onclick="saveTimer(2)">Save Timer</button>
+        </div>
+      </div>
+
+      <!-- Relay 3 -->
+      <div class="device">
+        <h3>Relay 3</h3>
+        <div id="indicator-3" class="indicator off"></div>
+        <p id="status-3">Status: OFF</p>
+        <button onclick="setRelay(3, 'ON')">ON</button>
+        <button onclick="setRelay(3, 'OFF')">OFF</button>
+
+        <div class="timer">
+         <label>ON</label>
+         <input type="time" id="on-3" step="60" lang="id">
+
+         <label>OFF</label>
+         <input type="time" id="off-3" step="60" lang="id">
+
+         <button onclick="saveTimer(3)">Save Timer</button>
+        </div>
+      </div>
+
+      <!-- Relay 4 -->
+      <div class="device">
+        <h3>Relay 4</h3>
+        <div id="indicator-4" class="indicator off"></div>
+        <p id="status-4">Status: OFF</p>
+        <button onclick="setRelay(4, 'ON')">ON</button>
+        <button onclick="setRelay(4, 'OFF')">OFF</button>
+
+        <div class="timer">
+         <label>ON</label>
+         <input type="time" id="on-4" step="60" lang="id">
+
+         <label>OFF</label>
+         <input type="time" id="off-4" step="60" lang="id">
+
+         <button onclick="saveTimer(4)">Save Timer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+    <script src="./app.js"></script>
+</body>
+</html>
